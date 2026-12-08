@@ -1,8 +1,8 @@
 name: Majsoul-Login
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '18 21 * * *'
+  schedule: #5:13
+   - cron: '13 21 * * *'
 jobs:
   login:
     name: Majsoul-Login
